@@ -735,7 +735,7 @@
     "api_key_vars": "ZAI_API_KEY",
     "url_param_vars": [],
     "response_type": "OpenAI",
-    "url": "https://api.z.ai/api/paas/v4/chat/completions",
+    "url": "https://api.z.ai/api/coding/paas/v4/chat/completions",
     "models": [
       {
         "id": "glm-5.1",
